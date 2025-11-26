@@ -1,5 +1,7 @@
-## Hi there 👋
+## 👋 Hi, I’m Ahmed
+I’m a **Full Stack Web Developer** passionate about building functional, scalable, and user-friendly applications. Over the years, I’ve developed SaaS products, implemented backend systems in **Python/Django**, and built dynamic frontends using **React**, **Next.js**, **Vue**, and **Nuxt**.
 
+I value clean code, good architecture, and smooth user experiences. Whether working independently or with a team, I focus on delivering high-quality work and meeting project deadlines with reliability and professionalism.
 <!--
 **boussouira/boussouira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
